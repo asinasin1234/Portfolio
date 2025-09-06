@@ -1,0 +1,77 @@
+@import "../../Styles/variables.scss";
+@import "../../Styles/mixin.scss";
+.hero-cont {
+  width: 100%;
+  height: fit-content;
+  color: $fontcolor;
+}
+.row-cont {
+  @include flex();
+}
+
+.col-one {
+  @include flex(center, end);
+  .hero-name {
+    width: fit-content;
+    span {
+      color: $fontcolor;
+      font-size: 20px;
+    }
+    h1 {
+      color: $fontcolor;
+      font-size: 80px;
+      font-weight: 800;
+    }
+  }
+}
+
+.hero-prof {
+  h1 {
+    color: $fontcolor;
+    font-size: 80px;
+    font-weight: 800;
+  }
+  p {
+    font-size: 15px;
+    color: $fontcolor;
+  }
+}
+.hero-img {
+  position: relative;
+  height: 450px;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 20px;
+  @include flex();
+  img {
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+  }
+}
+
+//responsive
+
+@media (max-width: 991px) {
+  .row-cont {
+    flex-direction: column;
+  }
+  .col {
+    flex: none;
+  }
+}
+@media (max-width: 441px) {
+  .hero-img {
+    width: 90%;
+  }
+  .hero-name {
+    h1 {
+      font-size: 66px;
+    }
+  }
+  .hero-prof {
+  h1{
+    font-size: 66px;
+  }
+  }
+}

@@ -1,0 +1,19 @@
+@import "../../Styles/mixin";
+
+.detail-page{
+    padding: 50px 0;
+    min-height: 100vh;
+}
+.detail-img{
+    width: 100%;
+    max-width: 600px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+.detail-title{
+    @include text(2rem, bold);
+    color: white;
+}
+.detail-des{
+    color: white;
+}

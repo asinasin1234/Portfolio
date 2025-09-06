@@ -1,0 +1,18 @@
+@import "../../Styles/mixin";
+
+.about-card{
+    padding: 10px;
+    width: 300px;
+    height: 300px;
+    border-radius: 20px;
+    background-color: #d0ff71;
+    color: black;
+    margin-bottom: 20px;
+  
+    @include flex();
+    flex-direction: column;
+    text-align: center;
+    h3{
+        @include text(2rem,500);
+    }
+}

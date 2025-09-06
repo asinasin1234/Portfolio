@@ -1,0 +1,53 @@
+@import "../../Styles/variables.scss";
+@import "../../Styles/mixin.scss";
+
+.skill-cont {
+  @include flex();
+  width: 100%;
+  min-height: 100vh;
+}
+.skills {
+  width: 50%;
+  @include flex(left);
+  flex-direction: column;
+  .skill-head {
+    width: 390px;
+  }
+  .skill-each {
+    width: 90%;
+    padding: 15px;
+    @include flex(left, space-between);
+    flex-direction: column;
+    border-bottom: 1px solid $fontcolor;
+    .skill-title {
+      @include flex(left, space-between);
+      .arrow {
+        transform: rotate(180deg);
+        transition: transform 0.5s ease;
+        &.open {
+          transform: rotate(0deg);
+        }
+      }
+    }
+    .skill-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.5s ease;
+      &.open {
+        max-height: 200px;
+      }
+    }
+  }
+}
+.skill-img {
+  width: 400px;
+  height: 400px;
+  position: relative;
+  overflow: hidden;
+  @include flex();
+  img {
+    width: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+  }
+}

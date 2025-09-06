@@ -1,0 +1,16 @@
+@import "../../Styles/variables.scss";
+.nav-cont{
+    background: $bgcolor;
+    width: fit-content;
+    border-radius: 30px;
+}
+.nav-link{
+    color: $fontcolor;
+    text-decoration: none;
+    &.active{
+        color: red !important;
+    }
+}
+.nav-btn{
+    border-radius: 30px;
+}

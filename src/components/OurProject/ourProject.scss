@@ -1,0 +1,23 @@
+@import "../../Styles/mixin";
+
+.ourProject-cont {
+  min-height: 100vh;
+  width: 100%;
+  padding: 50px;
+}
+.ourProject-title {
+  width: 100%;
+  h1 {
+    @include text(5rem, 900);
+  }
+  h2 {
+    @include text(1rem, 200);
+  }
+}
+.cards-cont {
+  margin-top: 50px;
+  flex-wrap: wrap;
+  width: 100%;
+  @include flex();
+  gap: 50px;
+}
