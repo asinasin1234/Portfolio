@@ -12,6 +12,13 @@
   flex-direction: column;
   .skill-head {
     width: 390px;
+    margin-left: 5px;
+    h1 {
+      font-size: 50px;
+    }
+    p {
+      font-size: 20px;
+    }
   }
   .skill-each {
     width: 90%;
@@ -49,5 +56,27 @@
     width: 100%;
     object-fit: cover;
     border-radius: 20px;
+  }
+}
+
+@media screen and (max-width: 991px) {
+  .skill-cont {
+    flex-direction: column-reverse;
+    margin-top: 50px;
+    gap: 10px;
+  }
+  .skills {
+    width: 90%;
+  }
+  .skill-img {
+    width: 90%;
+  }
+}
+
+@media screen and (max-width: 441px) {
+  .skills {
+    .skill-head {
+      width: 100%;
+    }
   }
 }

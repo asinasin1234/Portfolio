@@ -14,3 +14,11 @@
 .nav-btn{
     border-radius: 30px;
 }
+
+//responsive
+
+@media screen and (max-width: 571px){
+     .nav-cont{
+        width: 100%;
+     }
+}

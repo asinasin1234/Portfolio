@@ -7,34 +7,39 @@ import "./navBar.scss";
 import { Button } from "react-bootstrap";
 import { useNavigate } from "react-router-dom";
 
-
 function NavBar() {
-const navigate = useNavigate();
-
-
+  const navigate = useNavigate();
 
   return (
-    <Navbar className="nav-cont">
+    <Navbar expand="sm" className="nav-cont">
       <Container>
-        <Nav className="d-flex gap-1">
-          <NavLink to="/" className="nav-link">
-            Home
-          </NavLink>
-          <NavLink to="/about" className="nav-link">
-            About
-          </NavLink>
-          <NavLink to="/project" className="nav-link">
-            Project
-          </NavLink>
-          <NavLink to="/blog" className="nav-link">
-            Blog
-          </NavLink>
-        </Nav>
-        <Nav>
-          <Button to="/contact" className="nav-btn" variant="light" onClick={()=>navigate("/contact")}>
-            Contact
-          </Button>
-        </Nav>
+        <Navbar.Toggle aria-controls="basic-navbar-nav" />
+        <Navbar.Collapse id="basic-navbar-nav">
+          <Nav className="d-flex gap-1">
+            <NavLink to="/" className="nav-link">
+              Home
+            </NavLink>
+            <NavLink to="/about" className="nav-link">
+              About
+            </NavLink>
+            <NavLink to="/project" className="nav-link">
+              Project
+            </NavLink>
+            <NavLink to="/blog" className="nav-link">
+              Blog
+            </NavLink>
+          </Nav>
+          <Nav>
+            <Button
+              to="/contact"
+              className="nav-btn"
+              variant="light"
+              onClick={() => navigate("/contact")}
+            >
+              Contact
+            </Button>
+          </Nav>
+        </Navbar.Collapse>
       </Container>
     </Navbar>
   );
